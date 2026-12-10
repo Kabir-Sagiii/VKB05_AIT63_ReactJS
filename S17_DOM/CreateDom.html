@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head></head>
+
+  <body>
+    <h1>Create Dom element</h1>
+    <button onclick="fnCreate()">Create Image</button> <br /><br />
+
+    <script>
+      function fnCreate() {
+        // create DOM Element
+        var imgDomElement = document.createElement("img");
+
+        var headingDomElement = document.createElement("h2");
+
+        headingDomElement.innerText = "created using JS";
+
+        imgDomElement.width = "100";
+        imgDomElement.height = "100";
+        imgDomElement.src =
+          "https://thevou.com/wp-content/uploads/2025/06/Business-Professional-Dress-Code-Men.jpg";
+
+        var bodyDomelement = document.querySelector("body");
+
+        bodyDomelement.appendChild(imgDomElement);
+        bodyDomelement.appendChild(headingDomElement);
+      }
+    </script>
+  </body>
+</html>

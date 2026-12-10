@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      div {
+        width: 500px;
+        padding: 20px;
+        margin: 50px auto;
+        text-align: center;
+        box-shadow: 0 0 10px green;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <h1>Show / Hide Password</h1>
+      <input id="mybox" type="password" placeholder="enter password" />
+
+      <input id="check" type="checkbox" onclick="hideContent()" />
+      <label id="my-label" for="check">Check to Show Password</label>
+    </div>
+
+    <script>
+      function hideContent() {
+        let inputDomElement = document.querySelector("#mybox");
+        let labelDomelement = document.getElementById("my-label");
+        // let buttonDomElement = document.querySelector(".btn");
+
+        if (inputDomElement.type === "password") {
+          inputDomElement.type = "text";
+          labelDomelement.innerText = "Uncheck to Hide Password";
+          //   inputDomElement.value = "";
+          //   buttonDomElement.innerText = "Hide Password";
+        } else {
+          inputDomElement.type = "password";
+          labelDomelement.innerText = "Check to Show Password";
+          //   buttonDomElement.innerText = "Show Password";
+        }
+      }
+    </script>
+  </body>
+</html>
