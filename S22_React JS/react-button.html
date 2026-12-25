@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Button in React JS</title>
+    <!-- Configure React JS Library -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+    <!-- Configure the babel -->
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+
+    <!-- Configure ReactDOM Library -->
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+  <body>
+    <script type="text/babel">
+      //React JS code
+      const button = <button>React JS button </button>; // JSX
+      const heading = <h1> Welcome to React JS</h1>;
+      const para = <p> React Js is Library </p>;
+
+      //ReactDOM code
+      const root = ReactDOM.createRoot(document.querySelector("body"));
+      root.render([heading, para, button, heading, button]);
+    </script>
+  </body>
+</html>

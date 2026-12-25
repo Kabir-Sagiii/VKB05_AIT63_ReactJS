@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- React JS -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+    <!-- babel -->
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+
+    <!-- ReactDOM -->
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+      //MyForm Component
+      function MyForm(props) {
+        // props = {mytitle:"Login",btn:"Login"}
+        return (
+          <div>
+            <h1>{props.mytitle}</h1>
+            <input type="text" placeholder="username" />
+            <br />
+            <br />
+            <input type="password" placeholder="password" />
+            <br />
+            <br />
+            <button>{props.btn} </button>
+          </div>
+        );
+      }
+
+      ReactDOM.createRoot(document.getElementById("root")).render([
+        //Component Rendering
+
+        <MyForm mytitle="Login Form" btn="Login" />, //props
+
+        <MyForm mytitle="Registration From" btn="Sign In"></MyForm>,
+
+        <MyForm mytitle="MyForm" btn="Register"></MyForm>,
+
+        <MyForm mytitle="Quiz Form" btn="Sign Up"></MyForm>,
+      ]);
+    </script>
+  </body>
+</html>
